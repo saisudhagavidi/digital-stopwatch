@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101827, #243b55);
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.stopwatch {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 40px 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px #0004;
+}
+
+h1 {
+  color: #172b4d;
+  margin-bottom: 8px;
+}
+
+.stopwatch p {
+  color: #777;
+}
+
+.display {
+  margin: 35px 0;
+  padding: 25px 10px;
+  background: #101827;
+  color: #70dfbd;
+  border-radius: 12px;
+  font-family: monospace;
+  font-size: clamp(38px, 10vw, 55px);
+  font-weight: bold;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.start {
+  background: #16a34a;
+}
+
+.stop {
+  background: #dc3545;
+}
+
+.reset {
+  background: #334155;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.status {
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .stopwatch {
+    padding: 30px 15px;
+  }
+
+  .buttons {
+    gap: 8px;
+  }
+}
